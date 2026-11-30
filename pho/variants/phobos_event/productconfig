@@ -71,7 +71,9 @@
             {
               "launch_arguments":
               [
-                "-launch"
+                "-sso",
+                "-launch",
+                "Online.EnvironmentLabels=ALPHA"
               ],
               "regex": "PhobosApp.exe",
               "relative_path": "PhobosApp.exe",
