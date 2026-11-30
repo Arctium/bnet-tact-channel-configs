@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "74270_Win64Client_3_3_0_fenrisvendor3",
-      "token": "b78f7ecd-49c6-4644-9df1-33c3a8b97539"
+      "name": "74529_Win64Client_3_3_1_fenrisvendor3",
+      "token": "686faafc-b4ae-41f9-a9cc-e686ea8490b7"
     },
-    "buildKey": "53315f5418216492d56d35971b5c7548",
+    "buildKey": "08e0240649ac4906ade631c2984fdb78",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/95cf4050436827968117d50852640098"
@@ -29,7 +29,7 @@
         "cdns": "8ba8fd31ff5c56864770fe5fe5f42d01"
       }
     ],
-    "versionNumber": 74270,
-    "versionString": "3.3.0.74270"
+    "versionNumber": 74529,
+    "versionString": "3.3.0.74529"
   }
 }
