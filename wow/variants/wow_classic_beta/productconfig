@@ -70,7 +70,8 @@
             "wowdev",
             "wowz",
             "wow_classic",
-            "wow_classic_beta"
+            "wow_classic_beta",
+            "wowf"
           ],
           "title_id": "wow"
         },
@@ -91,7 +92,259 @@
         ]
       }
     },
+    "dede":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Hier klicken, um World of Warcraft Forever - Beta zu spielen.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://eu.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "enus":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Click here to play World of Warcraft Forever - Beta.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://us.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "eses":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Haz clic aquí para jugar a World of Warcraft Forever - Beta.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://eu.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "esmx":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Haz clic aquí para jugar a World of Warcraft Forever - Beta.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://us.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
     "force_dedupe": 1,
+    "frfr":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Cliquez ici pour jouer à World of Warcraft Forever - Beta.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://eu.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "kokr":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%월드 오브 워크래프트 포에버 - 베타/월드 오브 워크래프트 포에버 - 베타.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "월드 오브 워크래프트 포에버 - 베타를 실행하려면 여기를 클릭하십시오.",
+              "link": "%desktoppreference%월드 오브 워크래프트 포에버 - 베타.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "월드 오브 워크래프트 포에버 - 베타",
+              "helplink": "http://kr.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
     "platform":
     {
       "mac":
@@ -103,7 +356,7 @@
             "game":
             {
               "launch_arguments": [],
-              "relative_path": "World of Warcraft Beta.app",
+              "relative_path": "World of Warcraft Test.app",
               "switcher": false
             }
           },
@@ -186,6 +439,7 @@
                   "World of Warcraft Beta.app",
                   "World of Warcraft Beta-64.app",
                   "World of Warcraft Classic Beta.app",
+                  "World of Warcraft Test.app",
                   "Cache",
                   "Errors",
                   "Temp"
@@ -217,8 +471,8 @@
             "game":
             {
               "launch_arguments": [],
-              "relative_path": "WowB.exe",
-              "relative_path_arm64": "WowB-arm64.exe",
+              "relative_path": "WoWT.exe",
+              "relative_path_arm64": "WowT-ARM64.exe",
               "switcher": false
             }
           },
@@ -348,7 +602,11 @@
                   "Logs",
                   "Cache",
                   "Errors",
-                  "Temp"
+                  "Temp",
+                  "D3D12",
+                  "Fonts",
+                  "Interface",
+                  "Speech"
                 ],
                 "root": "%game%"
               }
@@ -382,13 +640,185 @@
                   "dbghelp.dll",
                   "Wow*arm64.exe",
                   "GFSDK_Aftermath_Lib.x64.dll",
-                  "WoW.mfil"
+                  "WoW.mfil",
+                  "BlizzardError.txt",
+                  "icudt78l.dat",
+                  "libxell.dll",
+                  "WowB_loader.dll"
                 ],
                 "root": "%game%"
               }
             }
           ]
         }
+      }
+    },
+    "ptbr":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Clique aqui para jogar o World of Warcraft Forever - Beta.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://us.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "ruru":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%World of Warcraft Forever - Beta/World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "Нажмите здесь, чтобы запустить World of Warcraft Forever - Beta.",
+              "link": "%desktoppreference%World of Warcraft Forever - Beta.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "World of Warcraft Forever - Beta",
+              "helplink": "http://eu.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "zhcn":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%《魔兽世界》“无限”——Beta测试/《魔兽世界》“无限”——Beta测试.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "点击这里运行《魔兽世界》“无限”——Beta测试。",
+              "link": "%desktoppreference%《魔兽世界》“无限”——Beta测试.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "《魔兽世界》“无限”——Beta测试",
+              "helplink": "http://cn.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
+      }
+    },
+    "zhtw":
+    {
+      "config":
+      {
+        "install":
+        [
+          {
+            "start_menu_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "link": "%commonstartmenu%《魔獸世界永恆》Beta 測試/《魔獸世界永恆》Beta 測試.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "desktop_shortcut":
+            {
+              "args": "--productcode=wow_classic_beta",
+              "description": "點選此連結以執行《魔獸世界永恆》Beta 測試。",
+              "link": "%desktoppreference%《魔獸世界永恆》Beta 測試.lnk",
+              "target": "%shortcutpath%",
+              "working_dir": "%installpath%"
+            }
+          },
+          {
+            "add_remove_programs_key":
+            {
+              "contact": "Blizzard Support",
+              "display_name": "《魔獸世界永恆》Beta 測試",
+              "helplink": "http://tw.blizzard.com/support/",
+              "icon_path": "%binarypath%",
+              "install_path": "%installpath%",
+              "locale": "%locale%",
+              "root": "World of Warcraft Classic Beta",
+              "uid": "%uid%",
+              "uninstall_path": "%uninstallpath%"
+            }
+          }
+        ]
       }
     }
   }

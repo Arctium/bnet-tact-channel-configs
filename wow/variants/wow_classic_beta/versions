@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-70532patch1.60.1_Beta",
-      "token": "2a326a9d-c6ed-4af7-9e1e-ff483bfb71aa"
+      "name": "WOW-71091patch1.60.1_PTR",
+      "token": "7324a1f7-b862-4847-b71b-e3bf0ef896ef"
     },
-    "buildKey": "ad1802f4455e427ed8b7769aab25b0c0",
+    "buildKey": "93d19ad7d600ccdc2afcb1515d087d38",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/f8ef49c8a3469ab6ca05997e7170937e"
@@ -17,7 +17,7 @@
     "productConfig":
     {
       "cdnPath": "",
-      "hash": "fcfd1bc39031f5921d00aee2d869adb5"
+      "hash": "108527c1edc1b0ec132f0ef952109762"
     },
     "regions":
     [
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 70532,
-    "versionString": "1.60.1.70532"
+    "versionNumber": 71091,
+    "versionString": "1.60.1.71091"
   }
 }
