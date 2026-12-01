@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "3354_Win64Client_0_1_0_event",
-      "token": "f5ae451e-00d1-4020-a5b8-e317cb8e42d6"
+      "name": "3366_Win64Client_0_1_0_event",
+      "token": "e9296f25-20fc-4b24-a008-53f698653661"
     },
-    "buildKey": "28a946cf86669be0be16829b04cea238",
+    "buildKey": "880e5ed1cb38fa74985f9bf7d7fc6707",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/8b35125b930d662972091be265aff45e"
@@ -30,6 +30,6 @@
       }
     ],
     "versionNumber": 1,
-    "versionString": "0"
+    "versionString": "00"
   }
 }
