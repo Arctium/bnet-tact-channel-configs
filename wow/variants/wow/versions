@@ -1,5 +1,5 @@
 {
-  "cn+eu+kr+sg+tw+xx":
+  "cn+kr+sg+tw+xx":
   {
     "armadilloKey": "",
     "build":
@@ -58,15 +58,15 @@
     "versionNumber": 70961,
     "versionString": "12.1.5.70961"
   },
-  "us":
+  "eu+us":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71238patch12.1.7_Retail",
-      "token": "56ab08a9-df35-419e-b383-0220aa4085c9"
+      "name": "WOW-71240patch12.1.7_Retail",
+      "token": "979b8404-9cb6-459d-a5d9-00291683e1b6"
     },
-    "buildKey": "c544b0d0125d6370eab346a3b0af4d06",
+    "buildKey": "2e394297fc989d21ee4c6c7783cf9ad2",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/b5aec93c89cb329ef45c9b6953637103"
@@ -114,7 +114,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 71235,
-    "versionString": "12.1.7.71238"
+    "versionNumber": 71240,
+    "versionString": "12.1.7.71240"
   }
 }
