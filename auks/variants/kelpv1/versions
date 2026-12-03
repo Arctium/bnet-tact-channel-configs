@@ -44,10 +44,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_30254572_kra_clean_bnet_v1_dev",
-      "token": "1da4a42d-09b6-4bd1-8055-5c117991e8f8"
+      "name": "trunk_30300855_kra_clean_bnet_v1_dev",
+      "token": "b31d1e4c-9eb3-4cc4-a1da-42a45a3f91bf"
     },
-    "buildKey": "ebadc48d01ab7a11eac4d8ac4c7147ef",
+    "buildKey": "5827e2436d83315dca55c12a81b486dc",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/cda8cce0302edf43d8e8e60cf67986a9"
@@ -76,7 +76,7 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30254572,
-    "versionString": "1.0.3.30254572d"
+    "versionNumber": 30300855,
+    "versionString": "1.0.3.30300855d"
   }
 }
