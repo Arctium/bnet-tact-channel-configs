@@ -4,18 +4,18 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "20261118-174422-grubby-okapi",
-      "token": "b3442738-dc32-4b61-bdc3-bda82454cbcb"
+      "name": "20261201-104351-witty-deer",
+      "token": "ca9fe6c1-0785-46e8-b6dc-0d6fbd8c2a8f"
     },
-    "buildKey": "a9c2d5faf7ec02492a7f091c577bad43",
+    "buildKey": "87d4b750c01b24212f531b75a96b3833",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/9a74ed97636c581ee1890a6818b29207"
     },
-    "keyRing": "0c61b1d4affeff21d5b7ead8dfb1f73e",
+    "keyRing": "998d90a0a08e3237ae7c59ef1a4a74a4",
     "keyRingFile":
     {
-      "name": "blue/keyrings/0c61b1d4affeff21d5b7ead8dfb1f73e"
+      "name": "blue/keyrings/998d90a0a08e3237ae7c59ef1a4a74a4"
     },
     "path": "tpr/aris",
     "productConfig":
@@ -47,7 +47,7 @@
         "cdns": "287b8918c145665428c6f714cdc6e3bd"
       }
     ],
-    "versionNumber": 546,
-    "versionString": "2C716E87B5FB32C905BCE44E50518380"
+    "versionNumber": 549,
+    "versionString": "ADA388CAE4E0EADA1AA7CC09CC06769F"
   }
 }
