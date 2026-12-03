@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "prometheus-2_26_0_0-156033-providcn1",
-      "token": "bd654e44-418b-4d5a-bdbd-0e0f54eaaea9"
+      "name": "prometheus-2_26_0_0-156094-providcn1",
+      "token": "d13331c8-5bc4-4ba4-9c53-6256be210069"
     },
-    "buildKey": "7732f2e276a26b5cff8b56a8bb4d5cb8",
+    "buildKey": "251c3eec84c10ea90696a2029412cfd8",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/9bf56a3b6cd28fd782935b71ae469b6c"
@@ -44,8 +44,8 @@
         "cdns": "919646d723f2fff72418101b1223ddb0"
       }
     ],
-    "versionNumber": 156033,
-    "versionString": "2.26.0.0.156033"
+    "versionNumber": 156094,
+    "versionString": "2.26.0.0.156094"
   },
   "us":
   {
