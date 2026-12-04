@@ -10,13 +10,13 @@
     "buildKey": "8b780065834b22307210ba54260af417",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/4adf6e4e2fce0f7bc205acd77117c97d"
+      "name": "green/cdnkeys/4adf6e4e2fce0f7bc205acd77117c97d"
     },
     "keyRing": "4c1b24ca1118b72b02ac237f2ddc85da",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "blue/keyrings/4c1b24ca1118b72b02ac237f2ddc85da"
+      "name": "green/keyrings/4c1b24ca1118b72b02ac237f2ddc85da"
     },
     "path": "tpr/arisdev",
     "productConfig":

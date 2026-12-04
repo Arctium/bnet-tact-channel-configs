@@ -10,7 +10,7 @@
     "buildKey": "3c537632620a8911641f05fe33d4ea5b",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/972470f7d64690df041fd24457b9fff7"
+      "name": "green/cdnkeys/972470f7d64690df041fd24457b9fff7"
     },
     "keyRing": "",
     "path": "tpr/cornv",
@@ -50,7 +50,7 @@
     "buildKey": "584e895f4d8ca0023d0f6e1be0482e5d",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/972470f7d64690df041fd24457b9fff7"
+      "name": "green/cdnkeys/972470f7d64690df041fd24457b9fff7"
     },
     "keyRing": "",
     "path": "tpr/cornv",
@@ -90,7 +90,7 @@
     "buildKey": "b4c0f1f9305eb8c051553ee75d9ebbad",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/972470f7d64690df041fd24457b9fff7"
+      "name": "green/cdnkeys/972470f7d64690df041fd24457b9fff7"
     },
     "keyRing": "",
     "path": "tpr/cornv",

@@ -10,12 +10,12 @@
     "buildKey": "5f6ea9ba0fd524c06d97eeb730ec7e54",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"
+      "name": "green/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"
     },
     "keyRing": "411aca9df30363a42a81fdf0571f6e3f",
     "keyRingFile":
     {
-      "name": "blue/keyrings/411aca9df30363a42a81fdf0571f6e3f"
+      "name": "green/keyrings/411aca9df30363a42a81fdf0571f6e3f"
     },
     "path": "tpr/fenris",
     "productConfig":
@@ -68,12 +68,12 @@
     "buildKey": "5f6ea9ba0fd524c06d97eeb730ec7e54",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"
+      "name": "green/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"
     },
     "keyRing": "411aca9df30363a42a81fdf0571f6e3f",
     "keyRingFile":
     {
-      "name": "blue/keyrings/411aca9df30363a42a81fdf0571f6e3f"
+      "name": "green/keyrings/411aca9df30363a42a81fdf0571f6e3f"
     },
     "path": "tpr/fenris",
     "productConfig":

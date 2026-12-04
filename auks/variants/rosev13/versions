@@ -10,7 +10,7 @@
     "buildKey": "6e5bb2cad85d439bcf08631bb58fe7bf",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
+      "name": "green/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
     },
     "keyRing": "",
     "path": "tpr/rosev",
@@ -50,7 +50,7 @@
     "buildKey": "1e66952aa275202fb189d4c58c62be75",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
+      "name": "green/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
     },
     "keyRing": "",
     "path": "tpr/rosev",
@@ -90,7 +90,7 @@
     "buildKey": "5ea3c9c0e352b4ef5c99fd068abe4a5d",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
+      "name": "green/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
     },
     "keyRing": "",
     "path": "tpr/rosev",
