@@ -4,19 +4,19 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "Build_5832351Change_14050533Upload_5832605",
-      "token": "09dd3b17-b91b-4d10-a3e2-26a2b7968fb4"
+      "name": "Build_5832351Change_14050533Upload_5833455",
+      "token": "5213be2d-02f0-4266-bf5e-e48d7c622ee8"
     },
-    "buildKey": "0afabea2e2a3e4e9aea8f6395a526f35",
+    "buildKey": "c625e64ad64e35e90c7c08d6e4336e8e",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/0bb31ba269202fe40b7adf1889b669b7"
     },
-    "keyRing": "776f4dd2ab636abd9032c2b3a1ac2892",
+    "keyRing": "44b327e082d223d29e7c4481004decf5",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "blue/keyrings/776f4dd2ab636abd9032c2b3a1ac2892"
+      "name": "blue/keyrings/44b327e082d223d29e7c4481004decf5"
     },
     "path": "tpr/malbdev",
     "productConfig":
