@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71139patch1.60.1_Retail",
-      "token": "cd63d148-4cd5-4d0d-a84d-9e1afe76a0ad"
+      "name": "WOW-71309patch1.60.1_Retail",
+      "token": "e33bbe78-a713-4078-b2b3-0b7c4b9801ff"
     },
-    "buildKey": "7a16decda3672d84db0d34d0784fda98",
+    "buildKey": "666c7832e5a35439957638c4004bca20",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/47a40ae43f96f21392005d0f6a3e0bc4"
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 71139,
-    "versionString": "1.60.1.71139"
+    "versionNumber": 71309,
+    "versionString": "1.60.1.71309"
   }
 }
