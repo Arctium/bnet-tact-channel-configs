@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-70522patch3.80.2_ClassicTitan",
-      "token": "eb2b8fa5-3e63-419f-84de-ca85f3db4c42"
+      "name": "WOW-71312patch3.80.2_ClassicTitan",
+      "token": "b3ab9bd1-8e13-4885-ba0d-75239addf46e"
     },
-    "buildKey": "eed3978f9e962450c5a358ef0dcbcf64",
+    "buildKey": "2c426ea46e2da903830027acfbf91cdd",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/aa540d6d77fa9bc61f07a62f5911e245"
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 70522,
-    "versionString": "3.80.2.70522"
+    "versionNumber": 71312,
+    "versionString": "3.80.2.71312"
   }
 }
