@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71089patch5.5.4_ClassicRetail",
-      "token": "b36a45ce-88ae-4022-a3f1-4bed107d9f61"
+      "name": "WOW-71317patch5.5.4_ClassicRetail",
+      "token": "c59f02db-6a38-4c58-8970-f3adc8b900e2"
     },
-    "buildKey": "1565bb08be2b1a8c181f7d471b3653fb",
+    "buildKey": "47418fd41c2effcc01b3bfca585571c4",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/9a62c5efbaf5da27f5df7410b154e8c6"
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 71089,
-    "versionString": "5.5.4.71089"
+    "versionNumber": 71317,
+    "versionString": "5.5.4.71317"
   }
 }
