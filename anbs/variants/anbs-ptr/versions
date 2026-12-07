@@ -4,18 +4,18 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "1234567_000_dev_empty_row",
-      "token": "ac4de405-510a-4533-86db-8610e40efc7c"
+      "name": "4039976_520_Gamescom_row",
+      "token": "9955f11f-4abe-42e7-a5ed-d7d04e7e8399"
     },
-    "buildKey": "98482c18166e36311ce502e3ef491869",
+    "buildKey": "f869ee7fe106114a7bbe36f8180df9c8",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/0af8c11cdb2a06fa7819898b09561117"
     },
-    "keyRing": "0c5fe6db364bb93d9b03a22a3cad8b48",
+    "keyRing": "2e3657d56ea877a167d43606def8d107",
     "keyRingFile":
     {
-      "name": "green/keyrings/0c5fe6db364bb93d9b03a22a3cad8b48"
+      "name": "green/keyrings/2e3657d56ea877a167d43606def8d107"
     },
     "path": "tpr/anbsptr",
     "productConfig":
@@ -47,7 +47,7 @@
         "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"
       }
     ],
-    "versionNumber": 1234567,
-    "versionString": "0.0.0.1234567"
+    "versionNumber": 4039976,
+    "versionString": "5.2.0.4039976"
   }
 }
