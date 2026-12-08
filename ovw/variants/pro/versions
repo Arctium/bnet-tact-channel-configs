@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "prometheus-2_25_1_0-154905-CN-NEAC-155284",
-      "token": "0b65bf48-0b43-4bd6-8c9d-a1cb8f714155"
+      "name": "prometheus-2_26_0_0-155905-CN-NEAC",
+      "token": "028e06ad-89ea-4ffb-9386-d45a384cc126"
     },
-    "buildKey": "2c64dbf9aed2868d19e4da21f2f9cc55",
+    "buildKey": "6b6ef208128230d699d886d07bc1895b",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
@@ -55,18 +55,18 @@
         "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"
       }
     ],
-    "versionNumber": 155284,
-    "versionString": "2.25.1.0.155284N"
+    "versionNumber": 155905,
+    "versionString": "2.26.0.0.155905N"
   },
   "eu+kr+us":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "prometheus-2_25_1_0-155284",
-      "token": "634a09dd-45ce-46d6-8210-a71fa844654c"
+      "name": "prometheus-2_26_0_0-155905",
+      "token": "72190d27-aea6-48d4-adfb-d9714ffe266c"
     },
-    "buildKey": "0fd69b11c55b79823602db55da997a04",
+    "buildKey": "c9e38bec79a5827d9b3df4870f94dfea",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
@@ -114,18 +114,18 @@
         "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"
       }
     ],
-    "versionNumber": 155284,
-    "versionString": "2.25.1.0.155284"
+    "versionNumber": 155905,
+    "versionString": "2.26.0.0.155905"
   },
   "nexon":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "prometheus-2_25_1_0-155284-KR-NGSX-BNET",
-      "token": "2508154b-2db3-42b4-a76b-8d9d0bf5a4b6"
+      "name": "prometheus-2_26_0_0-155905-KR-NGSX-BNET",
+      "token": "875fb1fc-07fe-4e92-8d71-034d989bb753"
     },
-    "buildKey": "416320088ec3f8a92a940ea10849f2be",
+    "buildKey": "44f7d6ca55f77c14efcf630112118aeb",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
@@ -173,7 +173,7 @@
         "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"
       }
     ],
-    "versionNumber": 155284,
-    "versionString": "2.25.1.0.155284KB"
+    "versionNumber": 155905,
+    "versionString": "2.26.0.0.155905KB"
   }
 }
