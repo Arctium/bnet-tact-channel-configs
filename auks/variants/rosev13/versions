@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "release_30321982_cod26_season2_bnet_v13_dev",
-      "token": "c9e66e4f-11d9-4b97-b067-1eeb0271a937"
+      "name": "release_30377407_cod26_season2_bnet_v13_dev",
+      "token": "f61b54fb-9a7a-429e-a75c-8ea6fc3f11bf"
     },
-    "buildKey": "6e5bb2cad85d439bcf08631bb58fe7bf",
+    "buildKey": "635cd4a6aa889769b4ceff175613221a",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/77cce3c245285fc50286e52515a6c5cf"
@@ -36,8 +36,8 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30321982,
-    "versionString": "0.0.0.30321982d"
+    "versionNumber": 30377407,
+    "versionString": "0.0.0.30377407d"
   },
   "kr":
   {
