@@ -1,12 +1,12 @@
 {
-  "cn+eu+kr+sg+tw+us+xx":
+  "us":
   {
     "all":
     {
       "config":
       {
         "data_dir": "Data/",
-        "decryption_key_name": "wowvendor",
+        "decryption_key_name": "wow_vendor_02",
         "display_locales":
         [
           "enUS",
@@ -138,7 +138,8 @@
             "wowdev",
             "wowz",
             "wow_classic",
-            "wow_classic_beta"
+            "wow_classic_beta",
+            "wowf"
           ],
           "title_id": "wow"
         },
