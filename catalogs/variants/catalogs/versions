@@ -382,10 +382,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "90ecac363c310ea2dc101f9da43d8291-5296",
-      "token": "ff9559a0-40f8-4617-8d76-274cd3914941"
+      "name": "585dc125e9007e664f76869276e09ad6-5304",
+      "token": "b9a567a9-a402-45e4-8c4b-ab4b0c9f2332"
     },
-    "buildKey": "a7745e35f38c4ec368046796c4f8cf23",
+    "buildKey": "a8fd281adee121790e888fbe6340b1df",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/654c41d9311e342acbd1395b83ce34b0"
