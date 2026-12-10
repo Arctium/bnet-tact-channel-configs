@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_30419286_zul_full_bnet_v10_dev",
-      "token": "0bc40cb6-5d50-4ad7-82a7-ae4e56854abe"
+      "name": "trunk_30421941_zul_full_bnet_v10_dev",
+      "token": "870f601a-b177-4840-a411-2a8514f0c449"
     },
-    "buildKey": "40c91cba6d609a8e236a5e8100401b83",
+    "buildKey": "06ddd4ccd08b373853883a0840409e70",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/972470f7d64690df041fd24457b9fff7"
@@ -36,8 +36,8 @@
         "cdns": "ad298166bc8896ec90ad1cff7b693bd5"
       }
     ],
-    "versionNumber": 30419286,
-    "versionString": "0.0.0.30419286d"
+    "versionNumber": 30421941,
+    "versionString": "0.0.0.30421941d"
   },
   "kr":
   {
