@@ -26,21 +26,21 @@
         [
           "kr"
         ],
-        "cdns": "c0e7d0a17586b7a6b77304f88db69983"
+        "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"
       },
       {
         "branches":
         [
           "eu"
         ],
-        "cdns": "8d77fec37bdc531f7ab7a2c3d7a11045"
+        "cdns": "87a06f78212104fe1a98f84f0157ff50"
       },
       {
         "branches":
         [
           "us"
         ],
-        "cdns": "bc1754f11f573e568506faa05cbe52e3"
+        "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"
       }
     ],
     "versionNumber": 74281,
