@@ -24,17 +24,16 @@
       {
         "branches":
         [
-          "kr"
+          "eu"
         ],
-        "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"
+        "cdns": "287b8918c145665428c6f714cdc6e3bd"
       },
       {
         "branches":
         [
-          "eu",
           "us"
         ],
-        "cdns": "70fbb2f2b28f7513cee248d0b4684659"
+        "cdns": "919646d723f2fff72418101b1223ddb0"
       }
     ],
     "versionNumber": 1,
