@@ -26,7 +26,7 @@
         [
           "eu"
         ],
-        "cdns": "40a3feb55a2626f3b3145db3111a2523"
+        "cdns": "287b8918c145665428c6f714cdc6e3bd"
       },
       {
         "branches":
@@ -34,14 +34,14 @@
           "tw",
           "us"
         ],
-        "cdns": "757e7b7e95a90045be37e99daf9f9421"
+        "cdns": "919646d723f2fff72418101b1223ddb0"
       },
       {
         "branches":
         [
           "kr"
         ],
-        "cdns": "30688aadb39751365a4b22cbfd74959b"
+        "cdns": "f2f702bf5f33ea42ec912e967665ef6b"
       }
     ],
     "versionNumber": 153619,
