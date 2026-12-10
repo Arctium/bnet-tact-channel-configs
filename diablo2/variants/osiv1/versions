@@ -26,21 +26,21 @@
         [
           "us"
         ],
-        "cdns": "5d399315430283867e0bfe8f8d148b04"
+        "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"
       },
       {
         "branches":
         [
           "eu"
         ],
-        "cdns": "0d29432d9fe5c1bd748572c3e74ccdd0"
+        "cdns": "87a06f78212104fe1a98f84f0157ff50"
       },
       {
         "branches":
         [
           "kr"
         ],
-        "cdns": "aedb8917d3ba11613f6a8337778a1d47"
+        "cdns": "1d6d6caf60482b4053b7231cbbb850fb"
       }
     ],
     "versionNumber": 1,
