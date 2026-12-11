@@ -10,13 +10,13 @@
     "buildKey": "db815337913fb4cea39f535e0326c0f1",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/7893f81873076c29ad4c6381624969cd"
+      "name": "blue/cdnkeys/7893f81873076c29ad4c6381624969cd"
     },
     "keyRing": "c259bce72fd4216d7d7e4380e0f65643",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "green/keyrings/c259bce72fd4216d7d7e4380e0f65643"
+      "name": "blue/keyrings/c259bce72fd4216d7d7e4380e0f65643"
     },
     "path": "tpr/lyrarc/1",
     "productConfig":

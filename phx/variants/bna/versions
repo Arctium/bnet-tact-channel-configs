@@ -10,7 +10,7 @@
     "buildKey": "e28f5f62860ebcb9c50b38a15778a2a8",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
+      "name": "blue/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
     },
     "keyRing": "",
     "path": "tpr/bnt002",
@@ -65,7 +65,7 @@
     "buildKey": "cb0114c14c569bc6bf310e2f48bd392b",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
+      "name": "blue/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
     },
     "keyRing": "",
     "path": "tpr/bnt002",
@@ -120,7 +120,7 @@
     "buildKey": "401bf479ca7b070137079647cd22d84f",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
+      "name": "blue/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
     },
     "keyRing": "",
     "path": "tpr/bnt002",
@@ -175,7 +175,7 @@
     "buildKey": "7964c1b98528a748661f991d08f84232",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
+      "name": "blue/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"
     },
     "keyRing": "",
     "path": "tpr/bnt002",

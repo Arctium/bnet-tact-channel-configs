@@ -10,12 +10,12 @@
     "buildKey": "f869ee7fe106114a7bbe36f8180df9c8",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/0af8c11cdb2a06fa7819898b09561117"
+      "name": "blue/cdnkeys/0af8c11cdb2a06fa7819898b09561117"
     },
     "keyRing": "2e3657d56ea877a167d43606def8d107",
     "keyRingFile":
     {
-      "name": "green/keyrings/2e3657d56ea877a167d43606def8d107"
+      "name": "blue/keyrings/2e3657d56ea877a167d43606def8d107"
     },
     "path": "tpr/anbsptr",
     "productConfig":

@@ -10,12 +10,12 @@
     "buildKey": "bbfc286431f77c41807dac056c436527",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/a6beae8194e52dcc3fcb494e1ed9f916"
+      "name": "blue/cdnkeys/a6beae8194e52dcc3fcb494e1ed9f916"
     },
     "keyRing": "51779b3ce650b927f523f0f4d4774b4e",
     "keyRingFile":
     {
-      "name": "green/keyrings/51779b3ce650b927f523f0f4d4774b4e"
+      "name": "blue/keyrings/51779b3ce650b927f523f0f4d4774b4e"
     },
     "path": "tpr/malb",
     "productConfig":

@@ -10,12 +10,12 @@
     "buildKey": "6b6ef208128230d699d886d07bc1895b",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
+      "name": "blue/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
     },
     "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
     "keyRingFile":
     {
-      "name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"
+      "name": "blue/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"
     },
     "path": "tpr/ovw",
     "productConfig":
@@ -69,12 +69,12 @@
     "buildKey": "c9e38bec79a5827d9b3df4870f94dfea",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
+      "name": "blue/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
     },
     "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
     "keyRingFile":
     {
-      "name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"
+      "name": "blue/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"
     },
     "path": "tpr/ovw",
     "productConfig":
@@ -128,12 +128,12 @@
     "buildKey": "44f7d6ca55f77c14efcf630112118aeb",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
+      "name": "blue/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"
     },
     "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
     "keyRingFile":
     {
-      "name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"
+      "name": "blue/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"
     },
     "path": "tpr/ovw",
     "productConfig":

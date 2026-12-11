@@ -10,13 +10,13 @@
     "buildKey": "87d4b750c01b24212f531b75a96b3833",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/89f85ad2c74e2324557d509e526146c2"
+      "name": "blue/cdnkeys/89f85ad2c74e2324557d509e526146c2"
     },
     "keyRing": "998d90a0a08e3237ae7c59ef1a4a74a4",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "green/keyrings/998d90a0a08e3237ae7c59ef1a4a74a4"
+      "name": "blue/keyrings/998d90a0a08e3237ae7c59ef1a4a74a4"
     },
     "path": "tpr/arisrc",
     "productConfig":

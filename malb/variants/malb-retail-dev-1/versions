@@ -10,13 +10,13 @@
     "buildKey": "c625e64ad64e35e90c7c08d6e4336e8e",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/0bb31ba269202fe40b7adf1889b669b7"
+      "name": "blue/cdnkeys/0bb31ba269202fe40b7adf1889b669b7"
     },
     "keyRing": "44b327e082d223d29e7c4481004decf5",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "green/keyrings/44b327e082d223d29e7c4481004decf5"
+      "name": "blue/keyrings/44b327e082d223d29e7c4481004decf5"
     },
     "path": "tpr/malbdev",
     "productConfig":

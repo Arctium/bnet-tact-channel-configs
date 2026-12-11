@@ -10,13 +10,13 @@
     "buildKey": "9edf5574a8c391fcc08958da304827c8",
     "cdnKeyFile":
     {
-      "name": "green/cdnkeys/4cc4ba1145a9d7f64d49938d19e86d5d"
+      "name": "blue/cdnkeys/4cc4ba1145a9d7f64d49938d19e86d5d"
     },
     "keyRing": "e9bb493fbdeb8ed0c6bd7391d3949359",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "green/keyrings/e9bb493fbdeb8ed0c6bd7391d3949359"
+      "name": "blue/keyrings/e9bb493fbdeb8ed0c6bd7391d3949359"
     },
     "path": "tpr/anbsdevbm",
     "productConfig":
