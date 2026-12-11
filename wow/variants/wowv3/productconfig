@@ -1,12 +1,12 @@
 {
-  "cn+eu+kr+tw+us":
+  "us":
   {
     "all":
     {
       "config":
       {
         "data_dir": "Data/",
-        "decryption_key_name": "wowvendor",
+        "decryption_key_name": "wow_vendor_02",
         "display_locales":
         [
           "enUS",
@@ -257,7 +257,7 @@
             "default_required_ram": 2048,
             "required_osspecs":
             {
-              "10.11":
+              "10.14":
               {
                 "required_subversion": 0
               }
