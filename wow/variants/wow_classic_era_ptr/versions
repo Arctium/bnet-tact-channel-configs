@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-70006patch2.5.6_ClassicPTR",
-      "token": "5ccaa825-58f8-497d-b392-d43f0738231d"
+      "name": "WOW-71321patch2.5.6_ClassicPTR",
+      "token": "abe8f2df-b633-4a4f-a24b-9c755c4f4dff"
     },
-    "buildKey": "aedfea3d99ab76b4ba2a07cc0951b5b6",
+    "buildKey": "4963c4d61ce1ca67878d37b1b2de1914",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/7a72f88b6b2fd952598d34c8d533f970"
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 70006,
-    "versionString": "2.5.6.70006"
+    "versionNumber": 71321,
+    "versionString": "2.5.6.71321"
   }
 }
