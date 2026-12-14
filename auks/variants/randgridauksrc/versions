@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_cod26_season1_driver_27_10_2026_29708533_valkyrie_ship1",
-      "token": "86763e4b-7167-421e-a113-4b8a40229d7c"
+      "name": "release_cod26_season2_driver_10_12_2026_30403126_valkyrie_ship",
+      "token": "dfc727c0-d6ef-4fce-8676-435ea3cfc66c"
     },
-    "buildKey": "c7eb5702073ff17643d41adaee7122e3",
+    "buildKey": "c2a7f2f0310d2cb0b1ef300af1615896",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/9160f7afc2ef3a26385d8bfbadd5fbed"
@@ -36,7 +36,7 @@
         "cdns": "287b8918c145665428c6f714cdc6e3bd"
       }
     ],
-    "versionNumber": 29708533,
-    "versionString": "1.0.0.29708533s"
+    "versionNumber": 30403126,
+    "versionString": "1.0.0.30403126s"
   }
 }
