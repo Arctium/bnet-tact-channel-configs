@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "SeaOfThieves_2.154.3573.0",
-      "token": "2e03fd45-6159-4262-93eb-5c52cb242edd"
+      "name": "SeaOfThieves_2.154.5749.0",
+      "token": "a7c9c1b6-939d-480d-a37a-bbc72962f470"
     },
-    "buildKey": "54d2d8fc81451adc060ad666b4caba72",
+    "buildKey": "8b695b6bf0a113add6764d6e0ba5721a",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/e93ba07aba32018f188bdd3547e50356"
@@ -36,7 +36,7 @@
         "cdns": "919646d723f2fff72418101b1223ddb0"
       }
     ],
-    "versionNumber": 1543573,
-    "versionString": "2.154.3573.0"
+    "versionNumber": 1545749,
+    "versionString": "2.154.5749.0"
   }
 }
