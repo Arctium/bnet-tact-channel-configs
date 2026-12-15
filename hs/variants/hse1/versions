@@ -1,23 +1,23 @@
 {
-  "cn+us":
+  "us":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "258533_37.2.0-hse1",
-      "token": "a38c9753-dc42-f64f-1276-ee61e3244b89"
+      "name": "Live-Event-3",
+      "token": "e10b9c77-3edf-44e7-a46d-e3aa5163b9b4"
     },
-    "buildKey": "2b09ad09403360dfe8362e906e064086",
+    "buildKey": "e27cbf2783b143a791f6f0ee3a2d59f1",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/506a4bf6ba24e1e821e6bbfa32e022ad"
     },
     "keyRing": "",
-    "path": "tpr/hse/2",
+    "path": "tpr/hse/3",
     "productConfig":
     {
       "cdnPath": "",
-      "hash": "b264256ee89ed9d7634abb401621549e"
+      "hash": "46a56d84915fa5683104fc4061be838b"
     },
     "regions":
     [
@@ -26,24 +26,31 @@
         [
           "kr"
         ],
-        "cdns": "cbc1b0f369ce9718d415068097832be6"
+        "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"
       },
       {
         "branches":
         [
           "us"
         ],
-        "cdns": "a744a1699a13347916dd9d7aa0ea70ed"
+        "cdns": "919646d723f2fff72418101b1223ddb0"
       },
       {
         "branches":
         [
           "eu"
         ],
-        "cdns": "0d29432d9fe5c1bd748572c3e74ccdd0"
+        "cdns": "287b8918c145665428c6f714cdc6e3bd"
+      },
+      {
+        "branches":
+        [
+          "cn"
+        ],
+        "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"
       }
     ],
-    "versionNumber": 258533,
-    "versionString": "37.2.0.258533"
+    "versionNumber": 1,
+    "versionString": "0.0.0"
   }
 }
