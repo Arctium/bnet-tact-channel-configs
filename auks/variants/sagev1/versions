@@ -10,7 +10,7 @@
     "buildKey": "ee091ea31340510b32c265f9347fe46a",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/a900e87b573ec805814195fe918300e9"
+      "name": "green/cdnkeys/a900e87b573ec805814195fe918300e9"
     },
     "keyRing": "",
     "path": "tpr/sagev",
@@ -50,7 +50,7 @@
     "buildKey": "ef04e34cd545be996ae53812d4c00c9f",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/a900e87b573ec805814195fe918300e9"
+      "name": "green/cdnkeys/a900e87b573ec805814195fe918300e9"
     },
     "keyRing": "",
     "path": "tpr/sagev",
@@ -90,7 +90,7 @@
     "buildKey": "3eda96dc07dd2253bb91f3a17ac7245f",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/a900e87b573ec805814195fe918300e9"
+      "name": "green/cdnkeys/a900e87b573ec805814195fe918300e9"
     },
     "keyRing": "",
     "path": "tpr/sagev",

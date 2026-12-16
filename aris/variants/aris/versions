@@ -10,12 +10,12 @@
     "buildKey": "87d4b750c01b24212f531b75a96b3833",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/9a74ed97636c581ee1890a6818b29207"
+      "name": "green/cdnkeys/9a74ed97636c581ee1890a6818b29207"
     },
     "keyRing": "998d90a0a08e3237ae7c59ef1a4a74a4",
     "keyRingFile":
     {
-      "name": "blue/keyrings/998d90a0a08e3237ae7c59ef1a4a74a4"
+      "name": "green/keyrings/998d90a0a08e3237ae7c59ef1a4a74a4"
     },
     "path": "tpr/aris",
     "productConfig":

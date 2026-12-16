@@ -10,13 +10,13 @@
     "buildKey": "230e27c0a59e1d930b5d250710373301",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/f9627303170d438e883a34690f7fd4a1"
+      "name": "green/cdnkeys/f9627303170d438e883a34690f7fd4a1"
     },
     "keyRing": "b7809d81ba8b1539d303ae882a3bb66a",
     "keyRingFile":
     {
       "algorithm": "Armadillo",
-      "name": "blue/keyrings/b7809d81ba8b1539d303ae882a3bb66a"
+      "name": "green/keyrings/b7809d81ba8b1539d303ae882a3bb66a"
     },
     "path": "tpr/arkdev",
     "productConfig":

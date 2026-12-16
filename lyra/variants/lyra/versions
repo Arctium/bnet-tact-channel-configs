@@ -10,12 +10,12 @@
     "buildKey": "db815337913fb4cea39f535e0326c0f1",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/ad2ec88ec2e445eb3ddaaec670d6d275"
+      "name": "green/cdnkeys/ad2ec88ec2e445eb3ddaaec670d6d275"
     },
     "keyRing": "c259bce72fd4216d7d7e4380e0f65643",
     "keyRingFile":
     {
-      "name": "blue/keyrings/c259bce72fd4216d7d7e4380e0f65643"
+      "name": "green/keyrings/c259bce72fd4216d7d7e4380e0f65643"
     },
     "path": "tpr/lyra",
     "productConfig":

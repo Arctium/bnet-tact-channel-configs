@@ -10,7 +10,7 @@
     "buildKey": "a5931af7eabe77b362e8cd32248c2876",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/2fce7039dee12e5a3ef0cfd784cdbeb1"
+      "name": "green/cdnkeys/2fce7039dee12e5a3ef0cfd784cdbeb1"
     },
     "keyRing": "",
     "path": "tpr/prov3/2",
@@ -58,7 +58,7 @@
     "buildKey": "1844b18ff44f66e7bb84bed377380b48",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/2fce7039dee12e5a3ef0cfd784cdbeb1"
+      "name": "green/cdnkeys/2fce7039dee12e5a3ef0cfd784cdbeb1"
     },
     "keyRing": "",
     "path": "tpr/prov3/2",

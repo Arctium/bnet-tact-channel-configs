@@ -10,12 +10,12 @@
     "buildKey": "c887047aa05ef0c1e778f270542f3b83",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/3e9ff43c9e0c55c651340490d172fef1"
+      "name": "green/cdnkeys/3e9ff43c9e0c55c651340490d172fef1"
     },
     "keyRing": "8cdb018d4fc957abaa88a110409afaca",
     "keyRingFile":
     {
-      "name": "blue/keyrings/8cdb018d4fc957abaa88a110409afaca"
+      "name": "green/keyrings/8cdb018d4fc957abaa88a110409afaca"
     },
     "path": "tpr/bdkodev/1",
     "productConfig":

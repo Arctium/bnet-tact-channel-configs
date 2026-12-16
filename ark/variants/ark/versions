@@ -10,12 +10,12 @@
     "buildKey": "f00e8485d6d727d150fce8d61a237c72",
     "cdnKeyFile":
     {
-      "name": "blue/cdnkeys/07b274f3cdd887752c5f4ffc4f9e97d8"
+      "name": "green/cdnkeys/07b274f3cdd887752c5f4ffc4f9e97d8"
     },
     "keyRing": "aad868f00d06922adc94fa43104f989a",
     "keyRingFile":
     {
-      "name": "blue/keyrings/aad868f00d06922adc94fa43104f989a"
+      "name": "green/keyrings/aad868f00d06922adc94fa43104f989a"
     },
     "path": "tpr/ark",
     "productConfig":
