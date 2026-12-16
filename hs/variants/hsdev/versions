@@ -1,23 +1,23 @@
 {
-  "android_cn+android_cn_dashen+android_cn_huawei+cn+ios_cn+us":
+  "us":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "257809_37.2.0-hsdev",
-      "token": "17be0db1-f52c-871f-3e6c-19f71fcbd1a2"
+      "name": "Live-DEV-2",
+      "token": "4117c23e-8000-451c-812f-8b0d6d827bf6"
     },
-    "buildKey": "340bb0ea7fc30afb54326c7e1b822401",
+    "buildKey": "3756871d59bedeb56fec443bdda613ef",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/009c2b183598a11e1163a69a26588596"
     },
     "keyRing": "",
-    "path": "tpr/hsdev",
+    "path": "tpr/hsdev/2",
     "productConfig":
     {
       "cdnPath": "",
-      "hash": "dce23ef2257893baefc306e5083806fa"
+      "hash": "27cdcb1d6cbb6cd86219ea53fdf61589"
     },
     "regions":
     [
@@ -43,7 +43,7 @@
         "cdns": "87a06f78212104fe1a98f84f0157ff50"
       }
     ],
-    "versionNumber": 257809,
-    "versionString": "37.2.0.257809"
+    "versionNumber": 1,
+    "versionString": "0.0.0"
   }
 }

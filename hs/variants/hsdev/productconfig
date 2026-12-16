@@ -1,5 +1,5 @@
 {
-  "android_cn+android_cn_dashen+android_cn_huawei+cn+ios_cn+us":
+  "us":
   {
     "all":
     {
@@ -8,7 +8,7 @@
         "beta": false,
         "containerless_do_clean_up": true,
         "data_dir": "Data/",
-        "decryption_key_name": "hslivedev",
+        "decryption_key_name": "hs_live_dev_01",
         "display_locales":
         [
           "deDE",
