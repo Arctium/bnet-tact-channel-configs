@@ -38,16 +38,16 @@
       {
         "branches":
         [
-          "eu"
+          "cn"
         ],
-        "cdns": "287b8918c145665428c6f714cdc6e3bd"
+        "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"
       },
       {
         "branches":
         [
-          "cn"
+          "eu"
         ],
-        "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"
+        "cdns": "287b8918c145665428c6f714cdc6e3bd"
       }
     ],
     "versionNumber": 1,
