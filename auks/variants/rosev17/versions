@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_30471850_cod26_daily_cod26_daily_bnet_v17_dev",
-      "token": "ca5b34c1-4cf0-4fea-8e9e-e0a8d08af226"
+      "name": "trunk_30513128_cod26_daily_cod26_daily_bnet_v17_dev",
+      "token": "f30bcda4-ae3f-4502-be12-9d1d8d184901"
     },
-    "buildKey": "f26c7c8a9e77f67ac438b4e7ebe499e5",
+    "buildKey": "b1063d7c835b79000e4949fadf08818f",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/c5744249472229918c91dd9f4a291dc0"
@@ -36,18 +36,18 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30471850,
-    "versionString": "0.0.0.30471850d"
+    "versionNumber": 30513128,
+    "versionString": "0.0.0.30513128d"
   },
   "kr":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_30397731_rex_br_br_all_bnet_v17_dev",
-      "token": "2f96c8d5-6eb5-4a6d-b3f8-d9f7b017aac7"
+      "name": "trunk_30512676_rex_br_br_all_bnet_v17_dev",
+      "token": "f61c4d0d-a364-4108-8637-e112e3c98a85"
     },
-    "buildKey": "22b88a9d6f790a76286f937ae1c5704f",
+    "buildKey": "0ca78ab6b5bd3b0a827ea6ca63818540",
     "cdnKeyFile":
     {
       "name": "blue/cdnkeys/c5744249472229918c91dd9f4a291dc0"
@@ -76,8 +76,8 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30397731,
-    "versionString": "0.0.1.30397731d"
+    "versionNumber": 30512676,
+    "versionString": "0.0.1.30512676d"
   },
   "us":
   {
