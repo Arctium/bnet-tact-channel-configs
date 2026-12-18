@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71543patch12.2.0_XPTR",
-      "token": "96acad42-4b86-4448-aea6-08c4f3d6bf85"
+      "name": "WOW-71569patch12.2.0_XPTR",
+      "token": "7e65336e-f00d-4e3d-8427-780feaa5b6b5"
     },
-    "buildKey": "90cde9824d5033d3c5c4b630c29a54fa",
+    "buildKey": "775dd758354d83c752963404d6b2f351",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 71543,
-    "versionString": "12.2.0.71543"
+    "versionNumber": 71569,
+    "versionString": "12.2.0.71569"
   }
 }
