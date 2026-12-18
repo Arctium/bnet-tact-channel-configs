@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-68943patch3.80.2_NEVendor3",
-      "token": "da616ffe-a263-4f8f-a991-4a93a97235f5"
+      "name": "WOW-71539patch3.80.3_NEVendor3",
+      "token": "d2148113-96e7-4213-ad47-ded68d409524"
     },
-    "buildKey": "b1acdaf1e4f7a98174de7e65a80bd9b8",
+    "buildKey": "d266e72f3f43c152d0e6bae6aeb10055",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/adcecc9892dc4bbf05bf709249d5b0a0"
@@ -50,7 +50,7 @@
         "cdns": "3cc07b8abb8ad2f7349e2613d7fdad94"
       }
     ],
-    "versionNumber": 68943,
-    "versionString": "3.80.2.68943"
+    "versionNumber": 71539,
+    "versionString": "3.80.3.71539"
   }
 }

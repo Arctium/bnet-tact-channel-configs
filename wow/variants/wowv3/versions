@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71401patch12.1.7_Vendor3",
-      "token": "4f6cca52-f017-4fd4-8b72-d2b98674aff1"
+      "name": "WOW-71535patch12.1.7_Vendor3",
+      "token": "f0c58b46-86bb-4d69-8a9c-46eb683ca457"
     },
-    "buildKey": "649a8bf602a77a18cece8a0661479c1d",
+    "buildKey": "5e2c3657f8a84f56d3c782ae9d7c38c0",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/6c4384b2d8faa871fe244984165497a6"
@@ -36,7 +36,7 @@
         "cdns": "919646d723f2fff72418101b1223ddb0"
       }
     ],
-    "versionNumber": 71401,
-    "versionString": "12.1.7.71401"
+    "versionNumber": 71535,
+    "versionString": "12.1.7.71535"
   }
 }
