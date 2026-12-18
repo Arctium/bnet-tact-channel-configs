@@ -57,11 +57,7 @@
                 "install_packages":
                 [
                   {
-                    "default_checked": "licensed",
-                    "licenses":
-                    [
-                      881555
-                    ],
+                    "default_checked": true,
                     "package_id": "auks-mw4-campaign",
                     "tags":
                     [
@@ -70,11 +66,7 @@
                     "title_string": "COD_CAMPAIGN"
                   },
                   {
-                    "default_checked": "licensed",
-                    "licenses":
-                    [
-                      881555
-                    ],
+                    "default_checked": true,
                     "package_id": "auks-mw4-multiplayer",
                     "tags":
                     [
@@ -83,11 +75,7 @@
                     "title_string": "COD_MULTIPLAYER"
                   },
                   {
-                    "default_checked": "licensed",
-                    "licenses":
-                    [
-                      881555
-                    ],
+                    "default_checked": true,
                     "package_id": "auks-mw4-dmz",
                     "tags":
                     [
