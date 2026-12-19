@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71347patch1.60.2_PTR",
-      "token": "e4c1e3a5-2aa0-4667-a087-65c7c095442c"
+      "name": "WOW-71567patch1.60.2_PTR",
+      "token": "572efbba-d9c6-4372-b364-7e00249df49c"
     },
-    "buildKey": "98ba3fcec234f806d9f5cf631c85dd4f",
+    "buildKey": "9014e1bae2db2fbab584501f1ad5e600",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/f8ef49c8a3469ab6ca05997e7170937e"
@@ -51,7 +51,7 @@
         "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"
       }
     ],
-    "versionNumber": 71347,
-    "versionString": "1.60.2.71347"
+    "versionNumber": 71567,
+    "versionString": "1.60.2.71567"
   }
 }
