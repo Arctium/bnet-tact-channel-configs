@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "WOW-71106patch1.60.2_NEVendor11",
-      "token": "ee035256-d004-42ba-9203-5353faea28eb"
+      "name": "WOW-71567patch1.60.2_NEVendor11",
+      "token": "94abbf89-c38a-43c4-8a69-87550506a7ec"
     },
-    "buildKey": "000ce027763c39cf817008fb44173c3b",
+    "buildKey": "5c0a6dff23ce1748f45a07141391e896",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/9ea0c6dabc938b4753900787c83da9f9"
@@ -50,7 +50,7 @@
         "cdns": "3cc07b8abb8ad2f7349e2613d7fdad94"
       }
     ],
-    "versionNumber": 71106,
-    "versionString": "1.60.2.71106"
+    "versionNumber": 71567,
+    "versionString": "1.60.2.71567"
   }
 }
