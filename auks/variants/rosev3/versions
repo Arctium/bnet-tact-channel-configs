@@ -4,6 +4,46 @@
     "armadilloKey": "",
     "build":
     {
+      "name": "trunk_30551373_cod26_daily_cod26_daily_bnet_v3_dev",
+      "token": "8e034141-75f0-4fc3-bb4a-8457a0cc6ae7"
+    },
+    "buildKey": "e135a2ba6f05e9adb60e74aec214d5bf",
+    "cdnKeyFile":
+    {
+      "name": "green/cdnkeys/cb602f27b4951a9f7472002eccf9ae46"
+    },
+    "keyRing": "",
+    "path": "tpr/rosev",
+    "productConfig":
+    {
+      "cdnPath": "",
+      "hash": "164681d86470348bf982cc4a8d5236a9"
+    },
+    "regions":
+    [
+      {
+        "branches":
+        [
+          "us"
+        ],
+        "cdns": "ad298166bc8896ec90ad1cff7b693bd5"
+      },
+      {
+        "branches":
+        [
+          "eu"
+        ],
+        "cdns": "084aea14e8342085ace15de6e8a53b72"
+      }
+    ],
+    "versionNumber": 30551373,
+    "versionString": "0.0.0.30551373d"
+  },
+  "kr":
+  {
+    "armadilloKey": "",
+    "build":
+    {
       "name": "trunk_30533010_cod26_daily_cod26_daily_bnet_v3_dev",
       "token": "288a8a39-c697-4eac-a92c-e1fdbb72603b"
     },
@@ -39,55 +79,15 @@
     "versionNumber": 30533010,
     "versionString": "0.0.0.30533010d"
   },
-  "kr":
-  {
-    "armadilloKey": "",
-    "build":
-    {
-      "name": "trunk_30471850_cod26_daily_cod26_daily_bnet_v3_dev",
-      "token": "5e9f0e33-82b4-45d1-b124-36f00d040ce3"
-    },
-    "buildKey": "fc8c49ddf2362edeb11a0dcdcf78ec37",
-    "cdnKeyFile":
-    {
-      "name": "green/cdnkeys/cb602f27b4951a9f7472002eccf9ae46"
-    },
-    "keyRing": "",
-    "path": "tpr/rosev",
-    "productConfig":
-    {
-      "cdnPath": "",
-      "hash": "9b9bdd9ddf7dde29a7b906907bed8148"
-    },
-    "regions":
-    [
-      {
-        "branches":
-        [
-          "us"
-        ],
-        "cdns": "ad298166bc8896ec90ad1cff7b693bd5"
-      },
-      {
-        "branches":
-        [
-          "eu"
-        ],
-        "cdns": "084aea14e8342085ace15de6e8a53b72"
-      }
-    ],
-    "versionNumber": 30471850,
-    "versionString": "0.0.0.30471850d"
-  },
   "us":
   {
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_30551373_cod26_daily_cod26_daily_bnet_v3_dev",
-      "token": "8e034141-75f0-4fc3-bb4a-8457a0cc6ae7"
+      "name": "trunk_30574926_cod26_daily_cod26_daily_bnet_v3_dev",
+      "token": "d96a0d5b-41ab-456a-a377-a952d259754a"
     },
-    "buildKey": "e135a2ba6f05e9adb60e74aec214d5bf",
+    "buildKey": "b250e06f17af4e4865c93f1e6177983e",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/cb602f27b4951a9f7472002eccf9ae46"
@@ -116,7 +116,7 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30551373,
-    "versionString": "0.0.0.30551373d"
+    "versionNumber": 30574926,
+    "versionString": "0.0.0.30574926d"
   }
 }
