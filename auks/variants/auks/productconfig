@@ -12,7 +12,7 @@
         ],
         "data_dir": "Data/",
         "enable_block_copy_patch": true,
-        "force_dedupe": 2,
+        "force_dedupe": 3,
         "form":
         {
           "game_dir":
@@ -57,7 +57,11 @@
                 "install_packages":
                 [
                   {
-                    "default_checked": true,
+                    "default_checked": "licensed",
+                    "licenses":
+                    [
+                      881555
+                    ],
                     "package_id": "auks-mw4-campaign",
                     "tags":
                     [
@@ -66,7 +70,11 @@
                     "title_string": "COD_CAMPAIGN"
                   },
                   {
-                    "default_checked": true,
+                    "default_checked": "licensed",
+                    "licenses":
+                    [
+                      881555
+                    ],
                     "package_id": "auks-mw4-multiplayer",
                     "tags":
                     [
@@ -75,7 +83,11 @@
                     "title_string": "COD_MULTIPLAYER"
                   },
                   {
-                    "default_checked": true,
+                    "default_checked": "licensed",
+                    "licenses":
+                    [
+                      881555
+                    ],
                     "package_id": "auks-mw4-dmz",
                     "tags":
                     [
