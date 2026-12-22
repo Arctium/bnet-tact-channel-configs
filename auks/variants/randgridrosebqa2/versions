@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "release_cod26_season2_driver_10_12_2026_30403126_valkyrie_dev2",
-      "token": "9587c5f3-ea5b-4790-975f-355ea1743813"
+      "name": "cert_cod26_season2_driver_22_12_2026_30581959_valkyrie_dev2",
+      "token": "ae5185ce-8ccf-45ef-8990-5b98cd3cf3d1"
     },
-    "buildKey": "ffa9964c9ea0083249ab7ff6a5a182e6",
+    "buildKey": "8ff85b98c20fbe8f1e84da4094b6b183",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/11c780586d134e42cb0587203245452a"
@@ -36,7 +36,7 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30403126,
-    "versionString": "0.0.1.30403126d"
+    "versionNumber": 30581959,
+    "versionString": "0.0.1.30581959d"
   }
 }
