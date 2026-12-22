@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "SeaOfThievesInsider_1.154.5457.0",
-      "token": "4366fef7-32d8-4bc1-9874-cb938cfef2af"
+      "name": "SeaOfThievesInsider_1.154.6593.0",
+      "token": "e2d340e2-0413-4e5a-800d-eeb0edd1a5ec"
     },
-    "buildKey": "b859daaf5f186b0f4309001ed8b59020",
+    "buildKey": "c51ff5d2aac69a8829b9bdec552aac7d",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/4f0d3583f0fbba7930e54115c11eb976"
@@ -43,7 +43,7 @@
         "cdns": "287b8918c145665428c6f714cdc6e3bd"
       }
     ],
-    "versionNumber": 1545457,
-    "versionString": "1.154.5457.0"
+    "versionNumber": 1546593,
+    "versionString": "1.154.6593.0"
   }
 }
