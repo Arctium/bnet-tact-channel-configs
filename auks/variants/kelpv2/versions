@@ -4,10 +4,10 @@
     "armadilloKey": "",
     "build":
     {
-      "name": "trunk_30535105_kra_clean_bnet_v2_dev",
-      "token": "8c9cfbe7-9ec8-4581-a913-475ec3f3e6b4"
+      "name": "trunk_30576012_kra_clean_bnet_v2_dev",
+      "token": "2a0c9276-67e1-41c9-8d6c-1b548326ee71"
     },
-    "buildKey": "97ee70b4e091bb27afd9468b39f7b8c0",
+    "buildKey": "b1b6efb30c83b358db7c9cb12c0cc271",
     "cdnKeyFile":
     {
       "name": "green/cdnkeys/a969523479534fae70abe49be2ca5793"
@@ -36,7 +36,7 @@
         "cdns": "084aea14e8342085ace15de6e8a53b72"
       }
     ],
-    "versionNumber": 30535105,
-    "versionString": "0.0.0.30535105d"
+    "versionNumber": 30576012,
+    "versionString": "0.0.0.30576012d"
   }
 }
